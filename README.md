@@ -64,7 +64,7 @@ Four status cards display:
 The header shows the device ID, latest telemetry timestamp, last successful refresh, and online/offline status.
 
 
-###LIVE LINK:
+### LIVE LINK:
         [ LINK HEAR](https://docs.google.com/spreadsheets/d/e/2PACX-1vQqtkZT-cn99j7b1to9DhUbOzIwY0zeabuJCO1Oaco5Jgng1h4SbrMIBZFJd3qCycKKdjUfFw5TWniP/pubhtml?gid=1996662719&single=true) 
 ### Interactive Charts
 
